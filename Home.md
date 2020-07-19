@@ -6,6 +6,6 @@ Welcome to the fulltsack_clone wiki!
 
 * [Minimum Viable Product List (MVP)](https://github.com/naracodes/fulltsack_clone/wiki/MVP-List)
 * [Database Schema](https://github.com/naracodes/fulltsack_clone/wiki/schema)
-* Sample State
-* Frontend Routes and Components
-* Backend Routes
+* [Sample State](https://github.com/naracodes/fulltsack_clone/wiki/sample_state)
+* [Frontend routes and components](https://github.com/naracodes/fulltsack_clone/wiki/Frontend-routes-and-components)
+* [Backend routes](https://github.com/naracodes/fulltsack_clone/wiki/Backend-routes)
