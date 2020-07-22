@@ -1,4 +1,5 @@
 --format seems off -- used RDoc
+Notes: add newsStand prop, tags prop
 
 {
     entities: {
