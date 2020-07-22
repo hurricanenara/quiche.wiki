@@ -15,9 +15,6 @@ Clone description goes here...
 Logged-in users can:
 * deposit/with draw to and from account
 * trade stocks
-* view brief information about a company
-* view price history of stock
-* view a collection of trending news from news sources
 * have access to a snapshot of her trading history of specific stock
 
 #### 4. Cryptocurrency
@@ -34,10 +31,27 @@ Logged-in users can:
 * Watchlist is displayed on dashboard
 * Stocks/crypto can be added or removed from watchlist
 
-#### 6. Dashboard and Profile
-* Logged in users have a private dashboard of her trading and watched stocks
+#### 6. Dashboard and Portfolio
+* A historical chart of her portfolio is staged (1D/1W/1M/3M/1Y/ALL)
+* A group of tags of popular and important topics are available
+* Trending news articles regarding public companies are available
+* Top movers (up and down) are staged
+* Other trending financial news articles are staged
+* On the right, a list of stocks/companies and cryptocurrencies a user is following is floated
 
-#### 7. Search Stocks/Cryptocurrencies
+#### 7. Asset/Stock Detail
+* A historical chart of clicked stock price is staged
+* Top 4 tags are staged with the historical chart
+* A brief snapshot of company info is staged
+* The rest of the tags are available for users to click on
+* Company related news are gathered and staged
+* Analyst ratings and Earnings
+* User's transactional history is staged if user has traded said stock
+* People Also Bought field stages stocks info of similar companies
+* On the right, user is presented a form to make a transaction (up to 5 order types)
+* User has ability to either add/remove to and from Watchlist
+
+#### 8. Search Stocks/Cryptocurrencies
 * Users can search for stocks via search bar
 
-#### 8. Production README
+#### 9. Production README
