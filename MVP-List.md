@@ -13,7 +13,7 @@ Clone description goes here...
 
 #### 3. Stocks
 Logged-in users can:
-* deposit/with draw to and from account
+* deposit into trading account or withdraw from it
 * trade stocks
 * have access to a snapshot of her trading history of specific stock
 
