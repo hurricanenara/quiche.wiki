@@ -19,7 +19,7 @@ Logged-in users can:
 
 #### 4. Cryptocurrency
 Logged-in users can:
-* deposit/withdraw to and from account
+* deposit into trading account or withdraw from it
 * trade cryptocurrencies
 * view brief information about a cryptocurrency
 * view price history of cryptocurrency
