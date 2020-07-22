@@ -10,20 +10,22 @@ Clone description goes here...
 * Users can't use certain features without logging in (trading stocks, etc)
 
 #### 3. Stocks
-* Logged in users can deposit/with draw to and from account
-* Logged in users can trade stocks
-* Logged in users can view brief information about a company
-* Logged in users can view price history of stock
-* Logged in users can view a collection of trending news from news sources
-* Logged in users have access to a snapshot of her trading history of specific stock
+Logged-in users can:
+* deposit/with draw to and from account
+* trade stocks
+* view brief information about a company
+* view price history of stock
+* view a collection of trending news from news sources
+* have access to a snapshot of her trading history of specific stock
 
 #### 4. Cryptocurrency
-* Logged in users can deposit/withdraw to and from account
-* Logged in users can trade cryptocurrencies
-* Logged in users can view brief information about a cryptocurrency
-* Logged in users can view price history of cryptocurrency
-* Logged in users can view a collection of trending news from news sources
-* Logged in users have access to a snapshot of her trading history of specific cryptocurrency
+Logged-in users can:
+* deposit/withdraw to and from account
+* trade cryptocurrencies
+* view brief information about a cryptocurrency
+* view price history of cryptocurrency
+* view a collection of trending news from news sources
+* have access to a snapshot of her trading history of specific cryptocurrency
 
 #### 5. Watchlist
 * Logged in users can watch stocks
