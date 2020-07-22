@@ -6,6 +6,7 @@ Clone description goes here...
 
 #### 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, and log out
+* Users can access Investing Basics via Learn
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (trading stocks, etc)
 
