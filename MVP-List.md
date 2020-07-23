@@ -1,20 +1,20 @@
 # MVP List
 
-Clone description goes here...
+Quiche (/ˈkiːʃ/ KEESH), a Robinhood clone, is a trading platform that allows users to trade NYSE and NASDAQ listed companies and cryptocurrencies commission-free.
 
 #### 1. Hosting on Heroku
 
 #### 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, and log out
   * When logged in, My Account button is activated from the root page
-* Users can access Investing Basics via Learn
+* Users can access Investing Basics via Learn without being logged in
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (trading stocks, etc)
 
 #### 3. Stocks
 Logged-in users can:
 * deposit into trading account or withdraw from it
-* trade stocks
+* trade (buy/sell) stocks
 * have access to a snapshot of her trading history of specific stock
 
 #### 4. Cryptocurrency
