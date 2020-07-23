@@ -25,9 +25,23 @@
 * `POST` `/api/cryptocurrencies` - buys a cryptocurrency
 * `DELETE` `/api/cryptocurrencies/:id` - sells a cryptocurrency
 
+#### `stock_transactions`
+* `GET` `/api/stock_transactions` - returns trader's stock transaction history
+* `GET` `/api/stock_transactions/:id` - returns a specific stock transaction
+* `POST` `/api/stock_transactions` - adds/creates/initiates a stock transaction
+* `PATCH` `/api/stock_transactions/:id` - edits a stock transaction
+* `DELETE` `/api/stock_transactions/:id` - deletes/cancels a stock transaction
+
+#### `bank_transactions`
+* `GET` `/api/bank_transactions` - returns trader's bank transaction history
+* `GET` `/api/bank_transactions/:id` - returns a specific bank transaction
+* `POST` `/api/bank_transactions` - adds/creates/initiates a bank transaction
+* `PATCH` `/api/bank_transactions/:id` - edits a bank transaction
+* `DELETE` `/api/bank_transactions/:id` - deletes/cancels a bank transaction
+
 #### `watchlist`
 * `GET` `/api/watchlist`- returns a list of stocks and cryptos user is following (?)
 * `POST` `/api/stocks/:stock_id/watchlist` - adds to watchlist
-* `DELETE` `/api/stocks/:stock_id/watchlist` - removes from watchlist
+* `DELETE` `/api/watchlist/:stock_id` - removes from watchlist
 
 
