@@ -29,3 +29,27 @@
 | stock_id         | integer       |not null, indexed        |
 | created_at       | datetime      |not null                 |
 | updated_at       | datetime      |not null                 |
+
+#### `stock_transaction`
+
+|  column name     |   data type   | details                 |
+| -----------------| ------------- | ------------------------|
+| id               | integer       |not null, primary key    |
+| user_id          | integer       |not null, indexed        |
+| stock_id         | integer       |not null, indexed        |
+| transaction_price| float         |not null                 |
+| quantity         | integer       |not null                 |
+| transaction_type | string        |not null                 |
+| created_at       | datetime      |not null                 |
+| updated_at       | datetime      |not null                 |
+
+#### `bank_transaction`
+
+|  column name     |   data type   | details                 |
+| -----------------| ------------- | ------------------------|
+| id               | integer       |not null, primary key    |
+| user_id          | integer       |not null, indexed        |
+| amount           | float         |not null                 |
+| transaction_type | string        |not null                 |
+| created_at       | datetime      |not null                 |
+| updated_at       | datetime      |not null                 |
