@@ -11,6 +11,8 @@
 | lastName         | string        |not null                 |
 | created_at       | datetime      |not null                 |
 | updated_at       | datetime      |not null                 |
+* indexed on `email, unique: true`
+* indexed on `session_token, unique: true`
 
 #### `assets`
 |  column name     |   data type   | details                 |
@@ -20,26 +22,34 @@
 | asset_name       | string        |not null, indexed, unique|
 | created_at       | datetime      |not null                 |
 | updated_at       | datetime      |not null                 |
+* indexed on `ticker, unique: true`
+* indexed on `asset_name, unique: true`
 
 #### `watchlists`
 
-|  column name     |   data type   | details                 |
-| -----------------| ------------- | ------------------------|
-| id               | integer       |not null, primary key    |
-| user_id          | integer       |not null, indexed        |
-| asset_id         | integer       |not null, indexed        |
-| created_at       | datetime      |not null                 |
-| updated_at       | datetime      |not null                 |
+|  column name     |   data type   | details                      |
+| -----------------| ------------- | -----------------------------|
+| id               | integer       |not null, primary key         |
+| user_id          | integer       |not null, indexed, foreign key|
+| asset_id         | integer       |not null, indexed, foreign key|
+| created_at       | datetime      |not null                      |
+| updated_at       | datetime      |not null                      |
+* `user_id` references `users`
+* `asset_id` references `assets`
+* indexed on `user_id`
+* indexed on `asset_id`
 
 #### `transactions`
 
-|  column name     |   data type   | details                 |
-| -----------------| ------------- | ------------------------|
-| id               | integer       |not null, primary key    |
-| user_id          | integer       |not null, indexed        |
-| asset_id         | integer       |not null, indexed        |
-| transaction_price| float         |not null                 |
-| transaction_type | string        |not null                 |
-| quantity         | integer       |not null                 |
-| created_at       | datetime      |not null                 |
-| updated_at       | datetime      |not null                 |
+|  column name     |   data type   | details                      |
+| -----------------| ------------- | -----------------------------|
+| id               | integer       |not null, primary key         |
+| user_id          | integer       |not null, indexed, foreign key|
+| asset_id         | integer       |not null, indexed, foreign key|
+| transaction_price| float         |not null                      |
+| transaction_type | string        |not null                      |
+| quantity         | integer       |not null                      |
+| created_at       | datetime      |not null                      |
+| updated_at       | datetime      |not null                      |
+* `user_id` references `users`
+* `asset_id` references `assets`
