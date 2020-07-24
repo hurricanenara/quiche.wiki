@@ -12,14 +12,16 @@ Components for the Robinhood clone:
   * `SessionForm`
 * `/signup`
   * `UserForm`
-* `/dashboard`
+* `/dashboard` - same as root?
   * `PortfolioIndex`
     * `PortfolioIndexItem`
-* `/users/:userId`
+  * `WatchlistIndex`
+    *WatchlistIndexItem
+* `/users/:userId` - same as dashboard?
   * `PortfolioComponent`
   * `WatchlistIndex`
     * `WatchlistIndexItem`
-* `/stocks/new`
+* `/stocks/new` - it is visible at all times on stock's show page
   * `StockForm`
-* `/stocks/:stockId`
+* `/stocks/:ticker`
   * `StockShow`
